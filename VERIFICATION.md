@@ -60,13 +60,13 @@ over the terminal feedback graph restricted to a box enclosing $\mathcal N$ for 
 
 The verified bounds $Q_{v,z}(N)\preceq\bar\lambda Q_{c,z}$, with $Q_{c,z}=T^{-\top}Q_cT^{-1}$, yield the nominal contraction bounds $\rho=1-1/\bar\lambda$. We use $\bar\lambda=16.5$ for $N=1$ and $\bar\lambda=16$ for $N=2$. In particular, we can choose $\rho=0.94$ for $N=1$, as in the manuscript.
 
-To obtain the constants in (18)–(20), we construct Jacobian enclosures on a physical state box containing $\mathcal N$ and the full admissible input set, additionally including the full disturbance set for the disturbance gain. With $H_N=P_s=P_f$, we verify
+To obtain the constants in (19)–(21), we construct Jacobian enclosures on a physical state box containing $\mathcal N$ and the full admissible input set, additionally including the full disturbance set for the disturbance gain. With $H_N=P_s=P_f$, we verify
 
 $$
 L_e=8,\quad L_s=1.4,\quad L_d=0.44, \quad\lambda_{\max}(H_N,P)\leq37.
 $$
 
-Using these constants and $\rho=0.94$, we verify the small-gain conditions (28)–(30) for all three schemes with $N=1$ by interval arithmetic. For $N=2$, we separately verify the nominal contraction bound.
+Using these constants and $\rho=0.94$, we verify the small-gain conditions (29)–(31) for all three schemes with $N=1$ by interval arithmetic. For $N=2$, we separately verify the nominal contraction bound.
 
 
 
